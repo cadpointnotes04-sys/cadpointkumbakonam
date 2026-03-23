@@ -1,0 +1,1850 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CADPOINT Training Centre | Professional Courses</title>
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Poppins', sans-serif;
+}
+
+:root {
+--orange: #ff7a00;
+--orange-light: #ffeedb;
+--orange-soft: #fff3e6;
+--orange-dark: #cc6200;
+--white: #ffffff;
+--text-dark: #2c3e50;
+--gray-light: #f8f9fa;
+--gray: #6c757d;
+}
+
+body {
+background: #f4f7fc;
+}
+
+/* NAVBAR ALIGNMENT FIX */
+.navbar .container{
+align-items:center;
+justify-content:space-between;
+background:white;
+box-shadow:0 4px 20px rgba(0,0,0,0.05);
+padding:10px 0;
+}
+
+/* Navbar Logo */
+.navbar-logo{
+height:55px;
+width:auto;
+object-fit:contain;
+}
+
+/* logo */
+.navbar-brand{
+display:flex;
+align-items:center;
+gap:8px;
+font-size:1.6rem;
+}
+
+/* nav menu center alignment */
+.navbar-nav{
+display:flex;
+align-items:center;
+gap:5px;
+}
+
+/* nav links equal height */
+.navbar-nav .nav-link{
+display:flex;
+align-items:center;
+gap:6px;
+height:38px;
+}
+.navbar-nav .nav-link:hover{
+color:var(--orange);
+}
+
+/* dropdown alignment */
+.dropdown-menu{
+margin-top:12px;
+}
+
+/* Enroll Button */
+.enroll-btn{
+background: linear-gradient(45deg,#ff7a18,#ffb347);
+color:white;
+font-weight:600;
+padding:8px 18px;
+border-radius:25px;
+border:none;
+transition:0.3s;
+}
+
+.input-group input{
+height:45px;
+font-size:15px;
+border-radius:0 25px 25px 0;
+}
+
+.input-group-text{
+border-radius:25px 0 0 25px;
+}
+
+.input-group{
+border-radius:25px;
+overflow:hidden;
+}
+
+.input-group:focus-within{
+box-shadow:0 0 10px rgba(255,122,0,0.2);
+border:1px solid var(--orange);
+}
+
+.enroll-btn:hover{
+transform:translateY(-2px);
+box-shadow:0 6px 15px rgba(0,0,0,0.2);
+color:white;
+}
+
+/* mobile alignment */
+@media (max-width:991px){
+.navbar-nav{
+margin-top:10px;
+align-items:flex-start;
+}
+.enroll-btn{
+  margin-left: 100px;
+}
+}
+
+#about img{
+transition:0.4s;
+}
+#about img:hover{
+transform:scale(1.05);
+}
+
+/* Dropdown menus */
+.dropdown-menu {
+border-radius: 12px;
+border: none;
+padding: 15px 20px;
+box-shadow: 0 15px 30px rgba(255,122,0,0.15);
+min-width: 260px;
+margin-top: 8px;
+border-top: 3px solid var(--orange);
+max-height: 400px;
+overflow-y: auto;
+}
+
+.dropdown-menu .dropdown-header {
+font-weight: 600;
+font-size: 15px;
+padding: 8px 0;
+color: var(--orange);
+border-bottom: 2px solid var(--orange-light);
+margin-bottom: 8px;
+}
+
+.dropdown-menu .dropdown-item {
+font-size: 14px;
+padding: 8px 15px;
+color: #4a5568;
+border-radius: 6px;
+transition: all 0.2s;
+}
+
+.dropdown-menu .dropdown-item:hover {
+background: var(--orange-soft);
+color: var(--orange);
+transform: translateX(5px);
+}
+
+/* Hero Section */
+.hero-section{
+position:relative;
+height:85vh;
+display:flex;
+align-items:center;
+justify-content:center;
+overflow:hidden;
+color:white;
+text-align:center;
+margin-top:70px;
+}
+
+.hero-video{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+object-fit:cover;
+z-index:-2;
+}
+
+.hero-overlay{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.55);
+z-index:-1;
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+}
+
+.hero-title{
+font-size:3rem;
+font-weight:700;
+margin-bottom:15px;
+}
+
+.hero-subtitle{
+font-size:1.1rem;
+max-width:650px;
+margin:auto;
+opacity:0.9;
+}
+
+.hero-btn{
+background:var(--orange);
+color:white;
+padding:12px 25px;
+border-radius:30px;
+font-weight:600;
+margin-right:10px;
+}
+
+.hero-btn:hover{
+background:var(--orange-dark);
+color:white;
+}
+
+.hero-btn2{
+background:white;
+color:var(--orange);
+padding:12px 25px;
+border-radius:30px;
+font-weight:600;
+}
+
+.hero-btn2:hover{
+background:var(--orange);
+color:white;
+}
+
+/* Section Styles */
+.section-container {
+padding: 60px 20px;
+margin: 30px 15px;
+border-radius: 25px;
+background: white;
+box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.category-title {
+font-size: 32px;
+font-weight: 700;
+color: var(--text-dark);
+margin-bottom: 40px;
+padding-left: 15px;
+border-left: 6px solid var(--orange);
+}
+
+.category-title i {
+color: var(--orange);
+margin-right: 15px;
+}
+
+/* Professional Course Card */
+.course-card {
+border: none;
+border-radius: 16px;
+background: white;
+box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+position: relative;
+display: flex;
+flex-direction: column;
+height: 100%;
+transition: all 0.3s ease;
+overflow: hidden;
+border: 1px solid #e9ecef;
+}
+
+.course-card:hover {
+transform: translateY(-5px);
+box-shadow: 0 15px 35px rgba(255,122,0,0.15);
+border-color: var(--orange);
+}
+
+/* Card Image */
+.card-image {
+height: 160px;
+position: relative;
+overflow: hidden;
+}
+
+.card-image img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+transition: transform 0.5s ease;
+}
+
+.course-card:hover .card-image img {
+transform: scale(1.1);
+}
+
+/* Overlay */
+.card-image::after {
+content: '';
+position: absolute;
+top: 0;
+left: 0;
+right: 0;
+bottom: 0;
+background: linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.5) 100%);
+}
+
+/* Category Badge */
+.course-category-badge {
+position: absolute;
+top: 15px;
+right: 15px;
+background: var(--orange);
+color: white;
+font-size: 0.75rem;
+font-weight: 600;
+padding: 6px 14px;
+border-radius: 30px;
+z-index: 2;
+display: flex;
+align-items: center;
+gap: 6px;
+box-shadow: 0 4px 10px rgba(255,122,0,0.3);
+}
+
+/* Offer Tag */
+.course-tag {
+position: absolute;
+top: 15px;
+left: 15px;
+background: #ff4757;
+color: white;
+font-size: 0.75rem;
+font-weight: 700;
+padding: 6px 14px;
+border-radius: 30px;
+z-index: 2;
+display: flex;
+align-items: center;
+gap: 6px;
+box-shadow: 0 4px 10px rgba(255,71,87,0.3);
+}
+
+/* Rating Badge */
+.rating-badge {
+position: absolute;
+bottom: 15px;
+left: 15px;
+background: rgba(255,255,255,0.95);
+backdrop-filter: blur(10px);
+color: #f59e0b;
+font-size: 0.8rem;
+font-weight: 600;
+padding: 4px 12px;
+border-radius: 20px;
+z-index: 2;
+display: flex;
+align-items: center;
+gap: 4px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Card Body */
+.card-body {
+padding: 20px;
+background: white;
+flex: 1;
+display: flex;
+flex-direction: column;
+}
+
+.card-title {
+font-size: 1.2rem;
+font-weight: 700;
+color: var(--text-dark);
+margin-bottom: 8px;
+line-height: 1.4;
+}
+
+.card-title a {
+text-decoration: none;
+color: inherit;
+transition: color 0.3s;
+}
+
+.card-title a:hover {
+color: var(--orange);
+}
+
+.card-text {
+font-size: 0.9rem;
+color: var(--gray);
+line-height: 1.5;
+margin-bottom: 16px;
+height: 60px;
+overflow: hidden;
+display: -webkit-box;
+-webkit-line-clamp: 3;
+-webkit-box-orient: vertical;
+}
+
+/* Course Meta */
+.course-meta {
+display: flex;
+flex-direction: column;
+gap: 8px;
+margin-bottom: 16px;
+padding-bottom: 16px;
+border-bottom: 1px solid #e9ecef;
+}
+
+.meta-item {
+display: flex;
+align-items: center;
+gap: 8px;
+font-size: 0.85rem;
+color: var(--gray);
+}
+
+.meta-item i {
+color: var(--orange);
+font-size: 0.9rem;
+}
+
+/* Batch Info */
+.batch-info {
+display: flex;
+align-items: center;
+margin-bottom: 16px;
+padding: 8px 12px;
+background: var(--orange-soft);
+border-radius: 8px;
+width: fit-content;
+}
+
+.batch-item {
+display: flex;
+align-items: center;
+gap: 8px;
+font-size: 0.85rem;
+color: var(--text-dark);
+}
+
+.batch-item i {
+color: var(--orange);
+}
+
+/* Button Group */
+.button-group {
+display: flex;
+gap: 10px;
+margin-top: auto;
+}
+
+.btn-whatsapp-enroll {
+flex: 1;
+background: #25D366;
+border: none;
+color: white;
+font-size: 0.9rem;
+font-weight: 600;
+padding: 12px;
+border-radius: 30px;
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 8px;
+transition: all 0.3s ease;
+text-decoration: none;
+border: 1px solid #25D366;
+}
+
+.btn-whatsapp-enroll:hover {
+background: white;
+color: #25D366;
+}
+
+/* Stats Section */
+.stats-section {
+background: white;
+padding: 3rem 0;
+margin: 3rem 0;
+box-shadow: 0 -4px 20px rgba(0,0,0,0.03);
+}
+
+.stat-item {
+text-align: center;
+padding: 2rem;
+}
+
+.stat-number {
+font-size: 2.5rem;
+font-weight: 800;
+color: var(--orange);
+margin-bottom: 0.5rem;
+}
+
+.stat-label {
+color: var(--text-dark);
+font-size: 1rem;
+font-weight: 500;
+}
+
+/* Navigation Buttons */
+.slider-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 45px;
+  height: 45px;
+  background: white;
+  border: none;
+  border-radius: 50%;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  cursor: pointer;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  color: var(--orange);
+  font-size: 1.2rem;
+}
+
+.slider-nav:hover {
+  background: var(--orange);
+  color: white;
+  transform: translateY(-50%) scale(1.1);
+  box-shadow: 0 8px 25px rgba(255,122,0,0.3);
+}
+
+.prev-btn {
+  left: -20px;
+}
+
+.next-btn {
+  right: -20px;
+}
+
+/* Dots Indicator */
+.slider-dots {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background: #dee2e6;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+  padding: 0;
+}
+
+.dot.active {
+  width: 25px;
+  background: var(--orange);
+  border-radius: 15px;
+}
+
+.dot:hover {
+  background: var(--orange);
+  transform: scale(1.2);
+}
+
+/* Stats Cards */
+.stat-card {
+  border: 1px solid rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1) !important;
+}
+
+/* Text utilities */
+.text-white-50 {
+  color: rgba(255,255,255,0.7) !important;
+}
+
+.opacity-90 {
+  opacity: 0.9;
+}
+
+/* Custom colors */
+.text-purple {
+  color: #764ba2;
+}
+
+.text-pink {
+  color: #ff0084;
+}
+/* Review Section Background */
+/* Section */
+.reviews-section {
+  background: #f8f9fa;
+  padding: 70px 0;
+}
+
+.review-wrapper {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.review-track {
+  display: flex;
+  gap: 24px;
+  width: max-content;
+  animation: scrollReviews 45s linear infinite;
+}
+
+.review-card {
+  min-width: 320px;
+  max-width: 320px;
+  background: #fff;
+  padding: 28px 24px;
+  border-radius: 24px;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+  transition: 0.3s;
+  border: 1px solid rgba(255,122,0,0.1);
+  position: relative;
+}
+
+.review-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 35px rgba(255,122,0,0.12);
+  border-color: var(--orange-light);
+}
+
+/* Profile section - text only, no images */
+.review-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+/* Avatar circle with initial - clean alternative */
+.review-avatar {
+  width: 48px;
+  height: 48px;
+  background: linear-gradient(135deg, var(--orange), #ffb347);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 700;
+  font-size: 1.2rem;
+  box-shadow: 0 4px 10px rgba(255,122,0,0.2);
+}
+
+.review-profile h6 {
+  margin: 0;
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--text-dark);
+}
+
+.stars {
+  color: #ffc107;
+  font-size: 14px;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.review-card p {
+  font-size: 0.9rem;
+  color: #4a5568;
+  margin-top: 8px;
+  line-height: 1.5;
+  font-style: normal;
+  position: relative;
+  padding-left: 0;
+}
+
+.review-card p::before {
+  content: '"';
+  font-size: 2rem;
+  color: var(--orange-light);
+  position: absolute;
+  left: -8px;
+  top: -12px;
+  opacity: 0.5;
+  font-family: serif;
+}
+
+/* Infinite scroll animation */
+@keyframes scrollReviews {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.review-track:hover {
+  animation-play-state: paused;
+}
+
+/* Contact Info Items */
+.contact-info-item {
+display: flex;
+align-items: center;
+margin-bottom: 20px;
+background: var(--gray-light);
+padding: 15px 20px;
+border-radius: 12px;
+border: 1px solid #e9ecef;
+transition: all 0.3s;
+}
+
+.contact-info-item:hover {
+background: var(--orange-soft);
+border-color: var(--orange);
+transform: translateX(5px);
+}
+
+.contact-info-item i {
+font-size: 24px;
+width: 45px;
+color: var(--orange);
+}
+
+.contact-info-item a {
+text-decoration: none;
+color: inherit;
+}
+
+.contact-info-item h6 {
+font-size: 15px;
+margin-bottom: 3px;
+color: var(--text-dark);
+font-weight: 600;
+}
+
+.contact-info-item p {
+font-size: 14px;
+color: var(--orange);
+margin: 0;
+font-weight: 500;
+}
+/* 📱 Mobile View */
+@media (max-width: 576px) {
+  .contact-info-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .contact-info-item i {
+    font-size: 16px;
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .contact-info-item div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .contact-info-item h6 {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.2;
+  }
+
+  .contact-info-item a {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.3;
+    word-break: break-all;
+  }
+}
+
+
+/* Footer */
+.footer {
+background: linear-gradient(135deg, var(--orange), #ff9f43);
+color: white;
+padding: 3rem 0 1.5rem;
+margin-top: 3rem;
+}
+
+.footer h5 {
+color: white;
+font-weight: 600;
+margin-bottom: 1.5rem;
+}
+
+.footer-links {
+list-style: none;
+padding: 0;
+}
+
+.footer-links li {
+margin-bottom: 0.75rem;
+}
+
+.footer-links a {
+color: rgba(255,255,255,0.9);
+text-decoration: none;
+transition: all 0.3s ease;
+display: flex;
+align-items: center;
+gap: 8px;
+}
+
+.footer-links a:hover {
+color: white;
+transform: translateX(5px);
+}
+
+.social-links {
+display: flex;
+gap: 1rem;
+margin-top: 1.5rem;
+}
+
+.social-links a {
+width: 40px;
+height: 40px;
+background: rgba(255,255,255,0.2);
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+color: white;
+text-decoration: none;
+transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+background: white;
+color: var(--orange) !important;
+transform: translateY(-3px);
+}
+
+.copyright {
+text-align: center;
+padding-top: 2rem;
+margin-top: 2rem;
+border-top: 1px solid rgba(255,255,255,0.2);
+color: rgba(255,255,255,0.9);
+}
+
+/* Modal Styles */
+.modal-content {
+border: none;
+border-radius: 16px;
+overflow: hidden;
+}
+
+.modal-header {
+background: linear-gradient(135deg, var(--orange), #ff9f43);
+color: white;
+border: none;
+padding: 1.5rem;
+}
+
+.modal-title {
+font-weight: 700;
+}
+
+.modal-body {
+padding: 2rem;
+}
+
+.modal-footer {
+border-top: 1px solid #e9ecef;
+padding: 1.5rem;
+}
+
+/* Floating Buttons */
+.floating-social {
+position: fixed;
+bottom: 30px;
+right: 20px;
+z-index: 1000;
+display: flex;
+flex-direction: column;
+gap: 12px;
+}
+
+.floating-social a {
+width: 55px;
+height: 55px;
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+color: white;
+font-size: 26px;
+box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+transition: all 0.3s;
+text-decoration: none;
+}
+
+.floating-social a:hover {
+transform: scale(1.1);
+}
+
+.floating-social .whatsapp-float {
+background: #25D366;
+}
+
+.floating-social .instagram-float {
+background: linear-gradient(45deg, #f09433, #d62976, #962fbf);
+}
+
+/* Back to Top */
+.back-to-top {
+position: fixed;
+bottom: 30px;
+left: 20px;
+width: 50px;
+height: 50px;
+background: var(--orange);
+color: white;
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 20px;
+cursor: pointer;
+opacity: 0;
+visibility: hidden;
+transition: all 0.3s;
+z-index: 999;
+box-shadow: 0 5px 20px rgba(255,122,0,0.5);
+}
+
+.back-to-top.show {
+opacity: 1;
+visibility: visible;
+}
+
+.back-to-top:hover {
+background: var(--orange-dark);
+transform: translateY(-5px);
+}
+
+/* Social Nav Icons */
+.social-nav-icons {
+display: flex;
+gap: 8px;
+margin-left: 15px;
+}
+
+.social-nav-icons a {
+color: var(--text-dark);
+font-size: 16px;
+width: 34px;
+height: 34px;
+display: flex;
+align-items: center;
+justify-content: center;
+border-radius: 50%;
+background: #f8f9fa;
+transition: all 0.3s;
+text-decoration: none;
+}
+
+.social-nav-icons .whatsapp:hover {
+background: #25D366;
+color: white;
+}
+
+.social-nav-icons .instagram:hover {
+background: #E4405F;
+color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+.hero-title {
+font-size: 1.8rem;
+}
+.hero-subtitle {
+font-size: 1rem;
+}
+.stat-item {
+padding: 1rem;
+}
+.stat-number {
+font-size: 2rem;
+}
+.category-title {
+font-size: 24px;
+}
+}
+</style>
+</head>
+<body>
+
+<!-- ========== LOGIN MODAL (MANDATORY) ========== -->
+<div class="modal fade" id="loginModal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header" style="background: linear-gradient(135deg, #ff7a00, #ff9f43);">
+        <h5 class="modal-title" id="loginModalLabel"><i class="fas fa-sign-in-alt me-2"></i>Login to Access Courses</h5>
+      </div>
+      <div class="modal-body">
+        <p>Please provide your details to unlock our complete course catalog and resources.</p>
+        <form id="loginForm">
+          <div class="mb-3">
+            <label for="loginName" class="form-label">Full Name *</label>
+            <input type="text" class="form-control" id="loginName" placeholder="Enter your full name" required>
+          </div>
+          <div class="mb-3">
+            <label for="loginPhone" class="form-label">Phone Number *</label>
+            <input type="tel" class="form-control" id="loginPhone" placeholder="10-digit mobile number" required>
+          </div>
+          <div class="mb-3">
+            <label for="loginCourse" class="form-label">Course Interested In *</label>
+            <select class="form-select" id="loginCourse" required>
+              <option value="">-- Select a course --</option>
+            </select>
+          </div>
+          <div id="loginError" class="alert alert-danger d-none"></div>
+          <div class="d-grid">
+            <button type="submit" class="btn btn-primary" style="background: #ff7a00; border: none;"><i class="fab fa-whatsapp me-2"></i>Login & Continue</button>
+          </div>
+          <p class="text-muted small text-center mt-3">* Your details will be sent to our team via WhatsApp for instant counselling</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Professional Navigation with ALL courses in dropdowns -->
+<nav class="navbar navbar-expand-lg navbar-light fixed-top">
+<div class="container">
+<a class="navbar-brand d-flex align-items-center" href="#">
+<img src="cadpoint kumbakonam logo (1).png" alt="CADPOINT Logo" class="navbar-logo">
+</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="navbarNav">
+<ul class="navbar-nav ms-auto align-items-center">
+<li class="nav-item">
+<a class="nav-link" href="#home"> Home</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="#about"> About</a>
+</li>
+
+<!-- Programming Dropdown - ALL COURSES -->
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" href="#" id="programmingDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+Programming
+</a>
+<ul class="dropdown-menu" aria-labelledby="programmingDropdown">
+<li><h6 class="dropdown-header"><i class="fas fa-code me-2"></i>Languages</h6></li>
+<li><a class="dropdown-item" href="#programming" onclick="filterCourses('C Programming')">C Programming</a></li>
+<li><a class="dropdown-item" href="#programming" onclick="filterCourses('C++ Programming')">C++ Programming</a></li>
+<li><a class="dropdown-item" href="#programming" onclick="filterCourses('C# Programming')">C# Programming</a></li>
+<li><a class="dropdown-item" href="#programming" onclick="filterCourses('Java Programming')">Java Programming</a></li>
+<li><a class="dropdown-item" href="#programming" onclick="filterCourses('Python Programming')">Python Programming</a></li>
+<li><a class="dropdown-item" href="#programming" onclick="filterCourses('JavaScript')">JavaScript</a></li>
+<li><a class="dropdown-item" href="#programming" onclick="filterCourses('PHP Development')">PHP Development</a></li>
+<li><a class="dropdown-item" href="#programming" onclick="filterCourses('R Programming')">R Programming</a></li>
+<li><hr class="dropdown-divider"></li>
+<li><h6 class="dropdown-header"><i class="fas fa-globe me-2"></i>Web Development</h6></li>
+<li><a class="dropdown-item" href="#programming" onclick="filterCourses('HTML & CSS')">HTML & CSS</a></li>
+<li><a class="dropdown-item" href="#programming" onclick="filterCourses('React JS')">React JS</a></li>
+<li><a class="dropdown-item" href="#programming" onclick="filterCourses('Node JS')">Node JS</a></li>
+<li><a class="dropdown-item" href="#programming" onclick="filterCourses('Frontend Development')">Frontend Development</a></li>
+<li><a class="dropdown-item" href="#programming" onclick="filterCourses('Backend Development')">Backend Development</a></li>
+<li><a class="dropdown-item" href="#programming" onclick="filterCourses('Java Full Stack')">Java Full Stack</a></li>
+<li><a class="dropdown-item" href="#programming" onclick="filterCourses('Python Full Stack')">Python Full Stack</a></li>
+<li><a class="dropdown-item" href="#programming" onclick="filterCourses('Full Stack Development')">Full Stack Development</a></li>
+<li><hr class="dropdown-divider"></li>
+<li><h6 class="dropdown-header"><i class="fas fa-database me-2"></i>Data & Database</h6></li>
+<li><a class="dropdown-item" href="#programming" onclick="filterCourses('Data Analyst')">Data Analyst</a></li>
+<li><a class="dropdown-item" href="#programming" onclick="filterCourses('Power BI')">Power BI</a></li>
+<li><a class="dropdown-item" href="#programming" onclick="filterCourses('SQL')">SQL</a></li>
+<li><a class="dropdown-item" href="#programming" onclick="filterCourses('Data Structures')">Data Structures</a></li>
+</ul>
+</li>
+
+<!-- Engineering Dropdown - ALL COURSES -->
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" href="#" id="engineeringDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+ Engineering
+</a>
+<ul class="dropdown-menu" aria-labelledby="engineeringDropdown">
+<li><h6 class="dropdown-header"><i class="fas fa-drafting-compass me-2"></i>CAD Software</h6></li>
+<li><a class="dropdown-item" href="#engineering" onclick="filterCourses('AutoCAD 2D')">AutoCAD 2D</a></li>
+<li><a class="dropdown-item" href="#engineering" onclick="filterCourses('AutoCAD 3D')">AutoCAD 3D</a></li>
+<li><a class="dropdown-item" href="#engineering" onclick="filterCourses('SolidWorks')">SolidWorks</a></li>
+<li><a class="dropdown-item" href="#engineering" onclick="filterCourses('NX CAD')">NX CAD</a></li>
+<li><a class="dropdown-item" href="#engineering" onclick="filterCourses('CATIA')">CATIA</a></li>
+<li><a class="dropdown-item" href="#engineering" onclick="filterCourses('Revit Architecture')">Revit Architecture</a></li>
+<li><a class="dropdown-item" href="#engineering" onclick="filterCourses('Revit MEP')">Revit MEP</a></li>
+<li><a class="dropdown-item" href="#engineering" onclick="filterCourses('SketchUp')">SketchUp</a></li>
+<li><a class="dropdown-item" href="#engineering" onclick="filterCourses('3Ds Max')">3Ds Max</a></li>
+<li><a class="dropdown-item" href="#engineering" onclick="filterCourses('E-CAD')">E-CAD</a></li>
+<li><hr class="dropdown-divider"></li>
+<li><h6 class="dropdown-header"><i class="fas fa-building me-2"></i>Structural & Analysis</h6></li>
+<li><a class="dropdown-item" href="#engineering" onclick="filterCourses('STAAD Pro')">STAAD Pro</a></li>
+<li><a class="dropdown-item" href="#engineering" onclick="filterCourses('ETABS')">ETABS</a></li>
+<li><a class="dropdown-item" href="#engineering" onclick="filterCourses('Tekla Structures')">Tekla Structures</a></li>
+<li><a class="dropdown-item" href="#engineering" onclick="filterCourses('SP3D')">SP3D</a></li>
+<li><hr class="dropdown-divider"></li>
+<li><h6 class="dropdown-header"><i class="fas fa-tools me-2"></i>MEP & Design</h6></li>
+<li><a class="dropdown-item" href="#engineering" onclick="filterCourses('MEP Design')">MEP Design</a></li>
+<li><a class="dropdown-item" href="#engineering" onclick="filterCourses('HVAC Design')">HVAC Design</a></li>
+<li><a class="dropdown-item" href="#engineering" onclick="filterCourses('Plumbing Design')">Plumbing Design</a></li>
+<li><a class="dropdown-item" href="#engineering" onclick="filterCourses('Fire Fighting Design')">Fire Fighting Design</a></li>
+<li><a class="dropdown-item" href="#engineering" onclick="filterCourses('Primavera P6')">Primavera P6</a></li>
+<li><a class="dropdown-item" href="#engineering" onclick="filterCourses('Embedded Systems')">Embedded Systems</a></li>
+</ul>
+</li>
+
+<!-- Software Dropdown - ALL COURSES -->
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" href="#" id="softwareDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+ Software
+</a>
+<ul class="dropdown-menu" aria-labelledby="softwareDropdown">
+<li><h6 class="dropdown-header"><i class="fas fa-file-excel me-2"></i>MS Office</h6></li>
+<li><a class="dropdown-item" href="#software" onclick="filterCourses('MS Office')">MS Office</a></li>
+<li><a class="dropdown-item" href="#software" onclick="filterCourses('Advanced Excel')">Advanced Excel</a></li>
+<li><a class="dropdown-item" href="#software" onclick="filterCourses('Computer Basics')">Computer Basics</a></li>
+<li><a class="dropdown-item" href="#software" onclick="filterCourses('Data Entry Course')">Data Entry Course</a></li>
+<li><a class="dropdown-item" href="#software" onclick="filterCourses('PGDCA')">PGDCA</a></li>
+<li><hr class="dropdown-divider"></li>
+<li><h6 class="dropdown-header"><i class="fas fa-calculator me-2"></i>Tally & Accounting</h6></li>
+<li><a class="dropdown-item" href="#software" onclick="filterCourses('Tally Prime')">Tally Prime</a></li>
+<li><a class="dropdown-item" href="#software" onclick="filterCourses('Professional Tally')">Professional Tally</a></li>
+<li><a class="dropdown-item" href="#software" onclick="filterCourses('Diploma in Tally')">Diploma in Tally</a></li>
+<li><a class="dropdown-item" href="#software" onclick="filterCourses('GST Filing')">GST Filing</a></li>
+<li><hr class="dropdown-divider"></li>
+<li><h6 class="dropdown-header"><i class="fas fa-chart-line me-2"></i>SAP Modules</h6></li>
+<li><a class="dropdown-item" href="#software" onclick="filterCourses('SAP All Modules')">SAP All Modules</a></li>
+<li><a class="dropdown-item" href="#software" onclick="filterCourses('SAP FICO')">SAP FICO</a></li>
+<li><a class="dropdown-item" href="#software" onclick="filterCourses('SAP MM')">SAP MM</a></li>
+</ul>
+</li>
+
+<!-- Graphic Design Dropdown - ALL COURSES -->
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" href="#" id="designDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+Graphic Design
+</a>
+<ul class="dropdown-menu" aria-labelledby="designDropdown">
+<li><h6 class="dropdown-header"><i class="fas fa-pen-fancy me-2"></i>Design Software</h6></li>
+<li><a class="dropdown-item" href="#design" onclick="filterCourses('Adobe Photoshop')">Adobe Photoshop</a></li>
+<li><a class="dropdown-item" href="#design" onclick="filterCourses('Adobe Illustrator')">Adobe Illustrator</a></li>
+<li><a class="dropdown-item" href="#design" onclick="filterCourses('CorelDRAW')">CorelDRAW</a></li>
+<li><a class="dropdown-item" href="#design" onclick="filterCourses('PageMaker')">PageMaker</a></li>
+<li><a class="dropdown-item" href="#design" onclick="filterCourses('Adobe Flash')">Adobe Flash</a></li>
+<li><a class="dropdown-item" href="#design" onclick="filterCourses('Dreamweaver')">Dreamweaver</a></li>
+<li><a class="dropdown-item" href="#design" onclick="filterCourses('DTP')">DTP</a></li>
+<li><a class="dropdown-item" href="#design" onclick="filterCourses('Figma')">Figma</a></li>
+<li><a class="dropdown-item" href="#design" onclick="filterCourses('Canva Design')">Canva Design</a></li>
+<li><hr class="dropdown-divider"></li>
+<li><h6 class="dropdown-header"><i class="fas fa-video me-2"></i>Video & Web</h6></li>
+<li><a class="dropdown-item" href="#design" onclick="filterCourses('Premiere Pro')">Premiere Pro</a></li>
+<li><a class="dropdown-item" href="#design" onclick="filterCourses('After Effects')">After Effects</a></li>
+<li><a class="dropdown-item" href="#design" onclick="filterCourses('Digital Marketing')">Digital Marketing</a></li>
+</ul>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#contact"> Contact</a>
+</li>
+</ul>
+
+<div class="d-flex align-items-center ms-3">
+<a href="#contact" class="btn enroll-btn"><i class="fas fa-graduation-cap me-2"></i>Enroll Now</a>
+</div>
+</div>
+</div>
+</nav>
+
+<!-- Back to Top Button -->
+<div class="back-to-top" id="backToTop">
+<i class="fas fa-arrow-up"></i>
+</div>
+
+<!-- Hero Section -->
+<section class="hero-section" id="home">
+<video autoplay muted loop class="hero-video">
+<source src="5198168-uhd_3840_2160_25fps (1).mp4" type="video/mp4">
+</video>
+<div class="hero-overlay"></div>
+<div class="container hero-content">
+<h1 class="hero-title">
+Master CAD, Programming & Software Skills
+</h1>
+<p class="hero-subtitle">
+Join CADPOINT Training Centre and build your career with industry expert trainers and real-time projects.
+</p>
+<div class="hero-buttons mt-4">
+<a href="#programming" class="btn hero-btn">Explore Courses</a>
+<a href="https://wa.me/919894865423" class="btn hero-btn2">Contact Us</a>
+</div>
+</div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="section-container">
+<div class="container">
+<h2 class="category-title">
+<i class="fas fa-building"></i> About CADPOINT
+</h2>
+<div class="row align-items-center">
+<div class="col-md-6 mb-4">
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800" class="img-fluid rounded-4 shadow" alt="Training Centre">
+</div>
+<div class="col-md-6">
+<h3 style="font-weight:700; color:#2c3e50;">
+Your Career Starts Here 🚀
+</h3>
+<p class="text-secondary mt-3">
+CADPOINT Training Centre is a leading institute in Kumbakonam offering professional training in CAD, Programming, Software, and Design courses. We focus on practical learning, real-time projects, and industry-level training.
+</p>
+<p class="text-secondary">
+With experienced trainers and modern lab facilities, we help students gain job-ready skills and build successful careers.
+</p>
+<div class="row mt-4">
+<div class="col-6 mb-3">
+<div class="d-flex align-items-center gap-2">
+<i class="fas fa-check-circle text-success"></i>
+<span>Expert Trainers</span>
+</div>
+</div>
+<div class="col-6 mb-3">
+<div class="d-flex align-items-center gap-2">
+<i class="fas fa-check-circle text-success"></i>
+<span>Real-time Projects</span>
+</div>
+</div>
+<div class="col-6 mb-3">
+<div class="d-flex align-items-center gap-2">
+<i class="fas fa-check-circle text-success"></i>
+<span>Placement Support</span>
+</div>
+</div>
+<div class="col-6 mb-3">
+<div class="d-flex align-items-center gap-2">
+<i class="fas fa-check-circle text-success"></i>
+<span>Affordable Fees</span>
+</div>
+</div>
+</div>
+<a href="#contact" class="btn hero-btn mt-3">
+Contact Us
+</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Programming Section -->
+<section id="programming" class="section-container">
+<div class="container">
+<h2 class="category-title"><i class="fas fa-code"></i>Programming Courses</h2>
+<div class="row g-4" id="programmingCourses"></div>
+</div>
+</section>
+
+<!-- Engineering Section -->
+<section id="engineering" class="section-container">
+<div class="container">
+<h2 class="category-title"><i class="fas fa-cogs"></i>Engineering & CAD Courses</h2>
+<div class="row g-4" id="engineeringCourses"></div>
+</div>
+</section>
+
+<!-- Software Section -->
+<section id="software" class="section-container">
+<div class="container">
+<h2 class="category-title"><i class="fas fa-desktop"></i>Software & Tally Courses</h2>
+<div class="row g-4" id="softwareCourses"></div>
+</div>
+</section>
+
+<!-- Design Section -->
+<section id="design" class="section-container">
+<div class="container">
+<h2 class="category-title"><i class="fas fa-paint-brush"></i>Graphic Design Courses</h2>
+<div class="row g-4" id="designCourses"></div>
+</div>
+</section>
+
+<!-- Reviews Section -->
+<section class="reviews-section py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 rounded-pill mb-3">
+        <i class="fas fa-star me-2"></i>Student Testimonials
+      </span>
+      <h2 class="display-5 fw-bold mb-3">What Our Students Say</h2>
+      <p class="text-secondary col-lg-6 mx-auto">Real feedback from our successful graduates who transformed their careers with CADPOINT</p>
+    </div>
+
+    <div class="row g-4 mb-5">
+      <div class="col-md-4">
+        <div class="stat-card text-center p-4 bg-white rounded-4 shadow-sm">
+          <div class="display-4 fw-bold text-primary mb-2">3000+</div>
+          <p class="text-secondary mb-0">Happy Students</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="stat-card text-center p-4 bg-white rounded-4 shadow-sm">
+          <div class="display-4 fw-bold text-primary mb-2">4.8</div>
+          <p class="text-secondary mb-0">Average Rating</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="stat-card text-center p-4 bg-white rounded-4 shadow-sm">
+          <div class="display-4 fw-bold text-primary mb-2">13+</div>
+          <p class="text-secondary mb-0">Years of Excellence</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <!-- Infinite scroll review slider - NO IMAGES, just initials & text -->
+    <div class="review-wrapper">
+      <div class="review-track" id="reviewTrack">
+        <!-- Reviews will be populated dynamically via JS without images -->
+      </div>
+    </div>
+    <div class="text-center mt-5">
+      <a href="https://www.google.com/search?q=CADPOINT+Kumbakonam+reviews" target="_blank" class="btn btn-primary px-4 py-2 rounded-pill">View More Reviews</a>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="section-container">
+  <div class="container">
+    <h2 class="category-title">Get In Touch</h2>
+    <div class="row">
+      <div class="col-md-6">
+        <div class="contact-info-item">
+          <i class="fas fa-phone-alt"></i>
+          <div>
+            <h6>Call Us</h6>
+            <a href="tel:+919047745605"><p>+91 90477 45605</p></a>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <i class="fas fa-envelope"></i>
+          <div>
+            <h6>Email Us</h6>
+            <a href="mailto:cadpointkumbakonam@gmail.com"><p>cadpointkumbakonam@gmail.com</p></a>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <i class="fab fa-whatsapp"></i>
+          <div>
+            <h6>WhatsApp</h6>
+            <a href="https://wa.me/919894865423"><p>+91 98948 65423</p></a>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <i class="fab fa-instagram"></i>
+          <div>
+            <h6>Instagram</h6>
+            <a href="https://www.instagram.com/kumbakonamcadpoint_/"><p>@kumbakonamcadpoint</p></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card p-4" style="border-radius:16px;">
+          <h4 class="mb-4" style="color: var(--orange);">Quick Enquiry</h4>
+          <form id="enquiryForm">
+            <input type="text" class="form-control mb-3" placeholder="Your Name" required>
+            <input type="email" class="form-control mb-3" placeholder="Your Email" required>
+            <input type="tel" class="form-control mb-3" placeholder="Phone Number" required>
+            <select class="form-control mb-3" id="courseSelect">
+              <option>Select Course</option>
+              <option>Java</option>
+              <option>Python</option>
+              <option>AutoCAD</option>
+              <option>Tally</option>
+            </select>
+            <button type="submit" class="btn w-100" style="background: linear-gradient(135deg, var(--orange), #ff9f43); border:none; padding:12px; border-radius:30px;">
+              Submit Enquiry <i class="fas fa-paper-plane ms-2"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+<div class="container">
+<div class="row">
+<div class="col-md-4 mb-4">
+<h5><i class="fas fa-graduation-cap me-2"></i> CADPOINT Training Centre</h5>
+<p class="text-light">Leading training centre for CAD, Programming, and Software courses with 15+ years of excellence in education.</p>
+<div class="social-links">
+<a href="#"><i class="fab fa-facebook-f"></i></a>
+<a href="#"><i class="fab fa-twitter"></i></a>
+<a href="#"><i class="fab fa-linkedin-in"></i></a>
+<a href="#"><i class="fab fa-instagram"></i></a>
+</div>
+</div>
+<div class="col-md-2 mb-4">
+<h5>Quick Links</h5>
+<ul class="footer-links">
+<li><a href="#home"><i class="fas fa-chevron-right"></i>Home</a></li>
+<li><a href="#programming"><i class="fas fa-chevron-right"></i>Programming</a></li>
+<li><a href="#engineering"><i class="fas fa-chevron-right"></i>Engineering</a></li>
+<li><a href="#software"><i class="fas fa-chevron-right"></i>Software</a></li>
+<li><a href="#design"><i class="fas fa-chevron-right"></i>Design</a></li>
+</ul>
+</div>
+<div class="col-md-3 mb-4">
+<h5>Contact Info</h5>
+<ul class="footer-links">
+<li><i class="fas fa-map-marker-alt"></i> Kumbakonam, Tamil Nadu</li>
+<li><i class="fas fa-phone"></i> +91 90477 45605 <br> <p style="margin-left: 20px;">+91 98948 65423</p></li>
+<li  style="display: flex; align-items: center; gap: 8px;"><i class="fas fa-envelope"></i>cadpointkumbakonam@gmail.com</li>
+</ul>
+</div>
+<div class="col-md-3 mb-4">
+<h5>Newsletter</h5>
+<p class="text-light">Subscribe for updates</p>
+<div class="input-group">
+<input type="email" class="form-control" placeholder="Your email">
+<button class="btn btn-light" type="button" style="color: var(--orange);">Subscribe</button>
+</div>
+</div>
+</div>
+<div class="copyright">
+<p>&copy; 2026 CADPOINT Training Centre. All rights reserved. Summer Special 30% OFF!</p>
+</div>
+</div>
+</footer>
+
+<!-- Course Details Modal -->
+<div class="modal fade" id="courseModal" tabindex="-1">
+<div class="modal-dialog modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-header">
+<h5 class="modal-title" id="modalTitle"></h5>
+<button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+</div>
+<div class="modal-body">
+<p id="modalDesc" class="text-secondary"></p>
+<div class="row">
+<div class="col-6">
+<p><strong><i class="far fa-clock me-2" style="color: var(--orange);"></i>Duration:</strong> <span id="modalDuration"></span></p>
+</div>
+<div class="col-6">
+<p><strong><i class="fas fa-tag me-2" style="color: var(--orange);"></i>Category:</strong> <span id="modalCategory"></span></p>
+</div>
+</div>
+<div class="mt-3">
+<h6 style="color: var(--orange);">What you'll learn:</h6>
+<ul class="text-secondary">
+<li>Hands-on practical training</li>
+<li>Industry expert instructors</li>
+<li>Certificate on completion</li>
+<li>Placement assistance</li>
+<li>30% Summer Special Discount</li>
+</ul>
+</div>
+</div>
+<div class="modal-footer">
+<button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+<button class="btn btn-whatsapp-enroll" id="modalEnrollBtn" style="background: #25D366; color: white; border: none; padding: 10px 20px; border-radius: 30px;">
+<i class="fab fa-whatsapp me-2"></i>Enroll Now
+</button>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+// Course Data organized by categories with image placeholders
+const courses = {
+programming: [
+    { name: 'C Programming', description: 'Learn C programming fundamentals and problem solving', duration: '6 Weeks', students: 900, rating: 4.6, image: 'https://images.unsplash.com/photo-1555066931-bf19f8fd1085?w=500&auto=format' },
+    { name: 'C++ Programming', description: 'Object oriented programming with C++ and STL', duration: '8 Weeks', students: 850, rating: 4.7, image: 'https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=500&auto=format' },
+    { name: 'C# Programming', description: 'Build Windows and web applications using C# and .NET', duration: '10 Weeks', students: 700, rating: 4.8, image: 'https://images.unsplash.com/photo-1555066931-bf19f8fd1085?w=500&auto=format' },
+    { name: 'Java Programming', description: 'Complete Java programming with projects and OOP concepts', duration: '12 Weeks', students: 1200, rating: 4.8, image: 'https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=500&auto=format' },
+    { name: 'Python Programming', description: 'Python programming for automation, data science and applications', duration: '10 Weeks', students: 1500, rating: 4.9, image: 'https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=500&auto=format' },
+    { name: 'JavaScript', description: 'Complete JavaScript course for web development', duration: '8 Weeks', students: 800, rating: 4.7, image: 'https://images.unsplash.com/photo-1579468118864-1b9ea3c0db4a?w=500&auto=format' },
+    { name: 'HTML & CSS', description: 'Build responsive websites with HTML5 and CSS3', duration: '6 Weeks', students: 2000, rating: 4.8, image: 'https://images.unsplash.com/photo-1547658719-da2b51169166?w=500&auto=format'},
+    { name: 'React JS', description: 'Build modern UIs with React JS framework', duration: '8 Weeks', students: 700, rating: 4.8, image: 'https://images.unsplash.com/photo-1633356122102-3fe601e05bd2?w=500&auto=format' },
+    { name: 'Node JS', description: 'Server-side JavaScript with Node.js', duration: '8 Weeks', students: 500, rating: 4.7, image: 'https://images.unsplash.com/photo-1627398242454-45a1465c2479?w=500&auto=format' },
+    { name: 'Data Analyst', description: 'Complete data analysis with Excel, SQL, Python and visualization', duration: '12 Weeks', students: 1100, rating: 4.9, image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&auto=format' },
+    { name: 'Power BI', description: 'Business intelligence and dashboard creation using Power BI', duration: '6 Weeks', students: 900, rating: 4.8, image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&auto=format' },
+    { name: 'R Programming', description: 'Data analysis, statistics, and visualization using R language', duration: '8 Weeks', students: 600, rating: 4.7, image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&auto=format' },
+    { name: 'PHP Development', description: 'Server-side web development using PHP and MySQL', duration: '8 Weeks', students: 650, rating: 4.7, image: 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=500&auto=format' },
+    { name: 'Data Structures', description: 'Learn arrays, linked lists, stacks, queues, trees, and algorithms', duration: '10 Weeks', students: 1000, rating: 4.9, image: 'https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=500&auto=format' },
+    { name: 'SQL', description: 'Database management, queries, joins, and data handling using SQL', duration: '6 Weeks', students: 900, rating: 4.8, image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&auto=format' },
+    { name: 'Frontend Development', description: 'HTML, CSS, JavaScript, React for UI development', duration: '10 Weeks', students: 1200, rating: 4.9, image: 'https://images.unsplash.com/photo-1547658719-da2b51169166?w=500&auto=format' },
+    { name: 'Backend Development', description: 'Server-side development using Node.js, APIs, and databases', duration: '12 Weeks', students: 950, rating: 4.8, image: 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=500&auto=format' },
+    { name: 'Java Full Stack', description: 'Frontend + Backend development using Java, Spring Boot, and React', duration: '16 Weeks', students: 800, rating: 4.9, image: 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=500&auto=format' },
+    { name: 'Python Full Stack', description: 'Full stack development using Python, Django, and modern frontend', duration: '16 Weeks', students: 850, rating: 4.9, image: 'https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=500&auto=format' },
+    { name: 'Full Stack Development', description: 'Become a complete full stack web developer with MERN', duration: '16 Weeks', students: 600, rating: 4.9, image: 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=500&auto=format' },
+],
+
+engineering: [
+    { name: 'AutoCAD 2D', description: 'Master 2D drafting and drawing with AutoCAD', duration: '6 Weeks', students: 1800, rating: 4.9, image: 'https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?w=500&auto=format' },
+    { name: 'AutoCAD 3D', description: 'Learn 3D modeling and visualization in AutoCAD', duration: '8 Weeks', students: 1200, rating: 4.8, image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=500&auto=format' },
+    { name: 'SolidWorks', description: 'Mechanical design and 3D modeling with SolidWorks', duration: '12 Weeks', students: 900, rating: 4.8, image: 'https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?w=500&auto=format' },
+    { name: 'Revit Architecture', description: 'BIM based architectural design training', duration: '10 Weeks', students: 700, rating: 4.7, image: 'https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=500&auto=format' },
+    { name: 'STAAD Pro', description: 'Structural analysis and design software training', duration: '8 Weeks', students: 500, rating: 4.7, image: 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=500&auto=format' },
+    { name: 'ETABS', description: 'Building structural design and analysis', duration: '8 Weeks', students: 450, rating: 4.6, image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=500&auto=format' },
+    { name: 'SketchUp', description: '3D architectural modeling training', duration: '6 Weeks', students: 600, rating: 4.5, image: 'https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=500&auto=format' },
+    { name: '3Ds Max', description: '3D modeling and rendering training', duration: '8 Weeks', students: 550, rating: 4.7, image: 'https://images.unsplash.com/photo-1618005198919-d3d4b5a92ead?w=500&auto=format' },
+    { name: 'E-CAD', description: 'Electrical CAD design and drafting using E-CAD tools', duration: '8 Weeks', students: 600, rating: 4.7, image: 'https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?w=500&auto=format' },
+    { name: 'Revit MEP', description: 'Building services design using Revit MEP (Electrical, Plumbing, HVAC)', duration: '10 Weeks', students: 750, rating: 4.8, image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=500&auto=format' },
+    { name: 'Embedded Systems', description: 'Microcontrollers, Arduino, and embedded system programming', duration: '12 Weeks', students: 500, rating: 4.7, image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?w=500&auto=format' },
+    { name: 'MEP Design', description: 'Mechanical, Electrical, Plumbing systems design training', duration: '10 Weeks', students: 650, rating: 4.8, image: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=500&auto=format' },
+    { name: 'HVAC Design', description: 'Heating, Ventilation, and Air Conditioning system design', duration: '8 Weeks', students: 700, rating: 4.8, image: 'https://images.unsplash.com/photo-1509395176047-4a66953fd231?w=500&auto=format' },
+    { name: 'Fire Fighting Design', description: 'Fire protection system design and safety standards', duration: '6 Weeks', students: 400, rating: 4.6, image: 'https://images.unsplash.com/photo-1521207418485-99c705420785?w=500&auto=format' },
+    { name: 'Plumbing Design', description: 'Water supply and drainage system design training', duration: '6 Weeks', students: 450, rating: 4.7, image: 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=500&auto=format' },
+    { name: 'Primavera P6', description: 'Project planning, scheduling and management using Primavera P6', duration: '8 Weeks', students: 500, rating: 4.8, image: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=500&auto=format' },
+    { name: 'SP3D (SmartPlant 3D)', description: 'Plant design and 3D modeling using SP3D software', duration: '10 Weeks', students: 350, rating: 4.7, image: 'https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?w=500&auto=format' },
+    { name: 'NX CAD', description: 'Advanced product design and engineering using Siemens NX CAD', duration: '12 Weeks', students: 400, rating: 4.8, image: 'https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=500&auto=format' },
+    { name: 'Tekla Structures', description: 'Steel detailing and structural modeling using Tekla', duration: '10 Weeks', students: 450, rating: 4.8, image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=500&auto=format' },
+    { name: 'CATIA', description: 'Advanced 3D design and product lifecycle management using CATIA', duration: '12 Weeks', students: 500, rating: 4.9, image: 'https://images.unsplash.com/photo-1565106430482-8f6e74349ca1?w=500&auto=format' }
+],
+
+software: [
+    { name: 'MS Office', description: 'Word, Excel, PowerPoint', duration: '6 Weeks', students: 2500, rating: 4.8, image: 'https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=500&auto=format' },
+    { name: 'Advanced Excel', description: 'Advanced Excel formulas, macros, and VBA', duration: '8 Weeks', students: 1800, rating: 4.9, image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&auto=format' },
+    { name: 'Computer Basics', description: 'Fundamentals of computer usage and applications', duration: '4 Weeks', students: 2000, rating: 4.6, image: 'https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=500&auto=format' },
+    { name: 'Data Entry Course', description: 'Typing and data entry with MS Office', duration: '6 Weeks', students: 600, rating: 4.5, image: 'https://images.unsplash.com/photo-1554224154-26032ffc0d07?w=500&auto=format' },
+    { name: 'PGDCA', description: 'Complete computer diploma covering MS Office, programming basics, internet, and database', duration: '6 Months', students: 1200, rating: 4.8, image: 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=500&auto=format' },
+    { name: 'Tally Prime', description: 'Accounting and GST training using Tally', duration: '8 Weeks', students: 1500, rating: 4.8, image: 'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=500&auto=format' },
+    { name: 'Professional Tally', description: 'Advanced accounting with Tally, GST, payroll, and real-time projects', duration: '10 Weeks', students: 1200, rating: 4.9, image: 'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=500&auto=format' },
+    { name: 'Diploma in Tally', description: 'Complete Tally course covering basics, GST, and accounting concepts', duration: '3 Months', students: 1500, rating: 4.8, image: 'https://images.unsplash.com/photo-1554224154-26032ffc0d07?w=500&auto=format' },
+    { name: 'SAP All Modules', description: 'Comprehensive SAP training covering FICO, MM, SD, HR, and more modules', duration: '4 Months', students: 800, rating: 4.9, image: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=500&auto=format' },
+    { name: 'GST Filing', description: 'GST return filing and taxation training', duration: '4 Weeks', students: 800, rating: 4.7, image: 'https://images.unsplash.com/photo-1554224154-26032ffc0d07?w=500&auto=format' },
+    { name: 'SAP FICO', description: 'Financial Accounting and Controlling with SAP', duration: '12 Weeks', students: 400, rating: 4.8, image: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=500&auto=format' },
+    { name: 'SAP MM', description: 'Materials Management with SAP', duration: '12 Weeks', students: 350, rating: 4.7, image: 'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=500&auto=format' },
+],
+
+design: [
+    { name: 'Adobe Photoshop', description: 'Master photo editing and manipulation with Photoshop', duration: '8 Weeks', students: 1400, rating: 4.9, image: 'https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?w=500&auto=format' },
+    { name: 'Adobe Illustrator', description: 'Create vector graphics and illustrations with Illustrator', duration: '8 Weeks', students: 1000, rating: 4.8, image: 'https://images.unsplash.com/photo-1626785774573-4b799315345d?w=500&auto=format' },
+    { name: 'CorelDRAW', description: 'Professional graphic design and illustration', duration: '8 Weeks', students: 1100, rating: 4.7, image: 'https://images.unsplash.com/photo-1626785774625-ddcddc3445e9?w=500&auto=format' },
+    { name: 'Premiere Pro', description: 'Professional video editing with Premiere Pro', duration: '8 Weeks', students: 700, rating: 4.8, image: 'https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=500&auto=format' },
+    { name: 'After Effects', description: 'Motion graphics and visual effects', duration: '10 Weeks', students: 450, rating: 4.7, image: 'https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=500&auto=format' },
+    { name: 'Digital Marketing', description: 'SEO, social media marketing, and online promotion', duration: '8 Weeks', students: 900, rating: 4.8, image: 'https://images.unsplash.com/photo-1557838923-2985c318be48?w=500&auto=format' },
+    { name: 'Figma', description: 'UI/UX design and prototyping with Figma', duration: '6 Weeks', students: 600, rating: 4.8, image: 'https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?w=500&auto=format' },
+    { name: 'Canva Design', description: 'Social media design using Canva', duration: '4 Weeks', students: 1500, rating: 4.7, image: 'https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=500&auto=format' },
+    { name: 'DTP (Desktop Publishing)', description: 'Learn printing design, layouts, brochures, and publishing tools', duration: '6 Weeks', students: 800, rating: 4.6, image: 'https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?w=500&auto=format' },
+    { name: 'PageMaker', description: 'Create professional page layouts for magazines and books using PageMaker', duration: '5 Weeks', students: 600, rating: 4.5, image: 'https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=500&auto=format' },
+    { name: 'Adobe Flash', description: 'Learn animation and interactive content creation using Adobe Flash', duration: '6 Weeks', students: 500, rating: 4.4, image: 'https://images.unsplash.com/photo-1505685296765-3a2736de412f?w=500&auto=format' },
+    { name: 'Dreamweaver', description: 'Design and develop responsive websites using Adobe Dreamweaver', duration: '8 Weeks', students: 700, rating: 4.6, image: 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=500&auto=format' },
+]
+};
+
+const whatsappNumber = '919894865423';
+
+function getCategoryIcon(category) {
+if(category === "programming") return "fa-code";
+if(category === "engineering") return "fa-drafting-compass";
+if(category === "software") return "fa-desktop";
+if(category === "design") return "fa-palette";
+return "fa-book";
+}
+
+function getCategoryDisplay(category) {
+if(category === "programming") return "Programming";
+if(category === "engineering") return "CAD/Engg";
+if(category === "software") return "Software";
+if(category === "design") return "Design";
+return category;
+}
+
+// Display courses for a specific category
+function displayCategoryCourses(category, containerId) {
+const container = document.getElementById(containerId);
+if (!container) return;
+
+container.innerHTML = "";
+
+courses[category].forEach(course => {
+const div = document.createElement("div");
+div.className = "col-lg-3 col-md-4 col-sm-6";
+
+const categoryIcon = getCategoryIcon(category);
+const rating = course.rating || 4.8;
+const students = course.students || 500;
+
+div.innerHTML = `
+<div class="course-card">
+<div class="card-image">
+<img src="${course.image}" alt="${course.name}">
+<span class="course-category-badge">
+<i class="fas ${categoryIcon}"></i>
+${getCategoryDisplay(category)}
+</span>
+<span class="course-tag">
+<i class="fas fa-tag"></i> 30% OFF
+</span>
+<span class="rating-badge">
+<i class="fas fa-star"></i> ${rating} (${students})
+</span>
+</div>
+<div class="card-body">
+<h5 class="card-title"><a href="#" onclick="showDetails('${course.name}', '${course.description}', '${course.duration}', '${getCategoryDisplay(category)}')">${course.name}</a></h5>
+<p class="card-text">
+${course.description}
+</p>
+<div class="course-meta">
+<span class="meta-item">
+<i class="far fa-clock"></i>
+${course.duration}
+</span>
+<span class="meta-item">
+<i class="fas fa-users"></i>
+${students}+ Students
+</span>
+</div>
+<div class="button-group" onclick="event.stopPropagation()">
+<button class="btn-whatsapp-enroll" onclick="sendWhatsApp('${course.name}', '${course.duration}')">
+<i class="fab fa-whatsapp"></i> Enroll Now
+</button>
+</div>
+</div>
+</div>
+`;
+container.appendChild(div);
+});
+}
+
+// Filter function for navbar clicks
+function filterCourses(courseName) {
+// Find which category the course belongs to
+for (let category in courses) {
+const found = courses[category].find(c => c.name === courseName);
+if (found) {
+// Scroll to the category section
+document.getElementById(category).scrollIntoView({ behavior: 'smooth' });
+break;
+}
+}
+}
+
+// WhatsApp integration
+function sendWhatsApp(name, duration) {
+const message = `Hi CADPOINT! I'm interested in the ${name} course (${duration}) with 30% Summer Special discount. Please provide more details.`;
+window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`, '_blank');
+}
+
+// Show details in modal
+function showDetails(name, desc, duration, category) {
+document.getElementById("modalTitle").innerText = name;
+document.getElementById("modalDesc").innerText = desc;
+document.getElementById("modalDuration").innerText = duration;
+document.getElementById("modalCategory").innerText = category;
+document.getElementById("modalEnrollBtn").onclick = () => sendWhatsApp(name, duration);
+new bootstrap.Modal(document.getElementById("courseModal")).show();
+}
+
+// Back to top
+window.addEventListener('scroll', () => {
+document.getElementById('backToTop').classList.toggle('show', window.scrollY > 300);
+});
+
+document.getElementById('backToTop').addEventListener('click', () => {
+window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+// Smooth scrolling
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+anchor.addEventListener('click', function(e) {
+e.preventDefault();
+const target = document.querySelector(this.getAttribute('href'));
+if(target) {
+target.scrollIntoView({ behavior: 'smooth' });
+// Close mobile menu if open
+document.getElementById('navbarNav')?.classList.remove('show');
+}
+});
+});
+
+// Enquiry form
+document.getElementById('enquiryForm')?.addEventListener('submit', function(e) {
+e.preventDefault();
+const name = this.querySelector('input[type="text"]').value;
+const phone = this.querySelector('input[type="tel"]').value;
+const email = this.querySelector('input[type="email"]').value;
+const course = document.getElementById('courseSelect').value;
+const message = `New Enquiry from ${name} (${phone}, ${email}) for ${course}`;
+window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`, '_blank');
+});
+
+// Initialize all category sections
+displayCategoryCourses("programming", "programmingCourses");
+displayCategoryCourses("engineering", "engineeringCourses");
+displayCategoryCourses("software", "softwareCourses");
+displayCategoryCourses("design", "designCourses");
+
+// REVIEWS SLIDER - NO IMAGES, only clean text with initials
+const reviewsList = [
+  { name: "Nithya Nithisri", rating: 5, text: "Good teaching.. one of the best education centre in Kumbakonam." },
+  { name: "Arun Kumar", rating: 5, text: "Friendly staff and very supportive trainers. Highly recommended." },
+  { name: "Divya", rating: 5, text: "Best place to improve practical skills with real-time projects." },
+  { name: "Karthik", rating: 5, text: "Excellent coaching and good environment for learning." },
+  { name: "Priya", rating: 5, text: "Very useful training sessions. Trainers explain clearly." },
+  { name: "Ravi", rating: 5, text: "Good infrastructure and practical oriented teaching." },
+  { name: "Meena", rating: 5, text: "Best institute for beginners and professionals." },
+  { name: "Suresh", rating: 5, text: "Excellent support and friendly trainers helped me a lot." },
+  { name: "Swetha", rating: 5, text: "Got placed immediately after completing Python course. Thanks CADPOINT!" },
+  { name: "Vignesh", rating: 5, text: "AutoCAD training was awesome, now working as a designer." }
+];
+
+function getInitials(name) {
+  return name.split(' ').map(n => n[0]).join('').toUpperCase().slice(0,2);
+}
+
+function buildReviewCards() {
+  const track = document.getElementById('reviewTrack');
+  if(!track) return;
+  let allCards = '';
+  // Double array for infinite smooth scroll
+  const doubled = [...reviewsList, ...reviewsList];
+  doubled.forEach(review => {
+    const stars = '★'.repeat(review.rating) + '☆'.repeat(5-review.rating);
+    const initials = getInitials(review.name);
+    allCards += `
+      <div class="review-card">
+        <div class="review-profile">
+          <div class="review-avatar">${initials}</div>
+          <h6>${review.name}</h6>
+        </div>
+        <div class="stars">${stars}</div>
+        <p>${review.text}</p>
+      </div>
+    `;
+  });
+  track.innerHTML = allCards;
+}
+buildReviewCards();
+
+// Smooth infinite scroll animation
+const trackEl = document.getElementById('reviewTrack');
+if(trackEl) {
+  let scrollAmount = 0;
+  function autoScrollReviews() {
+    if(!trackEl) return;
+    scrollAmount += 0.6;
+    if(scrollAmount >= trackEl.scrollWidth / 2) scrollAmount = 0;
+    trackEl.style.transform = `translateX(-${scrollAmount}px)`;
+    requestAnimationFrame(autoScrollReviews);
+  }
+  requestAnimationFrame(autoScrollReviews);
+}
+
+// ========== LOGIN / REGISTRATION LOGIC (WhatsApp store) ==========
+const isLoggedIn = localStorage.getItem('cadpoint_logged_in');
+if (!isLoggedIn) {
+  // Show modal (static, no close)
+  const loginModal = new bootstrap.Modal(document.getElementById('loginModal'), {
+    backdrop: 'static',
+    keyboard: false
+  });
+  loginModal.show();
+
+  // Populate course dropdown with all course names
+  const courseSelect = document.getElementById('loginCourse');
+  const allCourses = [];
+  for (let cat in courses) {
+    courses[cat].forEach(course => allCourses.push(course.name));
+  }
+  allCourses.sort().forEach(courseName => {
+    const option = document.createElement('option');
+    option.value = courseName;
+    option.textContent = courseName;
+    courseSelect.appendChild(option);
+  });
+}
+
+// Handle login form submission – send to WhatsApp
+document.getElementById('loginForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const name = document.getElementById('loginName').value.trim();
+  const phone = document.getElementById('loginPhone').value.trim();
+  const course = document.getElementById('loginCourse').value;
+  const errorDiv = document.getElementById('loginError');
+
+  if (!name || !phone || !course) {
+    errorDiv.classList.remove('d-none');
+    errorDiv.textContent = 'Please fill all fields.';
+    return;
+  }
+
+  // Validate phone number (10 digits)
+  if (!/^\d{10}$/.test(phone)) {
+    errorDiv.classList.remove('d-none');
+    errorDiv.textContent = 'Please enter a valid 10-digit phone number.';
+    return;
+  }
+
+  errorDiv.classList.add('d-none');
+
+  // Send data to WhatsApp
+  const waMsg = `*New Login / Registration from Website*%0AName: ${name}%0APhone: ${phone}%0ACourse: ${course}`;
+  window.open(`https://wa.me/${whatsappNumber}?text=${waMsg}`, '_blank');
+
+  // Save flag in localStorage
+  localStorage.setItem('cadpoint_logged_in', 'true');
+  // Hide modal
+  const loginModal = bootstrap.Modal.getInstance(document.getElementById('loginModal'));
+  loginModal.hide();
+  alert('✅ Login successful! Welcome to CADPOINT. Your details have been shared with our team. You can now explore all courses.');
+});
+
+</script>
+</body>
+</html>
